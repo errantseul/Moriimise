@@ -327,6 +327,35 @@
             ],
             "notes": "ⓘ <b>catatan:</b><ul><li>Sharing 1 tahun garansi 6 bulan</li><li>Private 1 tahun garansi 6 bulan, bisa req acc sendiri</li></ul>"
           },
+{
+            "name": "◟♯ . / beautyplus pro . !",
+            "badge": "╰┈➤ all garansi backfree only",
+            "rows": [
+              { "lbl": "Sharing 2u — 7 Hari", "price": "15k" },
+              { "lbl": "Sharing 2u — 14 Hari", "price": "24k" },
+              { "lbl": "Sharing 2u — 1 Bulan", "price": "36k" },
+              { "lbl": "Private — 7 Hari", "price": "24k" },
+              { "lbl": "Private — 14 Hari", "price": "36k" },
+              { "lbl": "Private — 1 Bulan", "price": "45k" },
+              { "lbl": "Lifetime ios — Garansi 3 Bulan", "price": "50k" },
+              { "lbl": "Lifetime ios — Garansi 6 Bulan", "price": "60k" }
+            ],
+            "notes": "ⓘ <b>catatan:</b><ul><li> WAJIB konfirmasi device yang digunakan</li><li> Made by order, sesuai antrian yaa, bisa cepat juga (NO RUSH!)</li><li>Bill yang diperoleh tetap lifetime (namun jika ada kendala admin hanya memberikan garansi selama 1 bulan sesuai tanggal order)</li><li> History tercampur - Login via Apple ID seller (Support IOS only LIFETIME) atau login via email (ANDROID-Ios)</li><li> Garansi backfree only (tidak ada garansi apabila kelogout apapun alasannya)</li></ul>"
+          },
+
+{
+            "name": "◟♯ . / snow ai vip . !",
+            "badge": "╰┈➤ all garansi backfree only",
+            "rows": [
+              { "lbl": "Sharing (2-3u) — 7 Hari", "price": "12k" },
+              { "lbl": "Sharing (2-3u) — 14 Hari", "price": "20k" },
+              { "lbl": "Sharing (2-3u) — 1 Bulan", "price": "25k" },
+              { "lbl": "Private — 7 Hari", "price": "18k" },
+              { "lbl": "Private — 14 Hari", "price": "25k" },
+              { "lbl": "Private — 1 Bulan", "price": "35k" }
+            ],
+            "notes": "ⓘ <b>catatan:</b><ul><li> ANDROID ONLY - ios error </li><li> Bisa membuat foto AI untuk profesional, dilengkapi berbagai filter kartun AI</li><li> Perbaiki latar belakang dan hapus bagian tertentu</li><li> Kualitas foto terbaik dengan mode High-Resolution</li><li> Garansi backfree only (tidak ada garansi apabila kelogout apapun alasannya)</li></ul>"
+          },
           {
             "name": "◟♯ . / prequel . !",
             "rows": [
@@ -567,6 +596,19 @@
             ]
           },
           {
+            "name": "◟♯ . / elicit ai pro . !",
+            "badge": "╰┈➤ all garansi backfree only",
+            "rows": [
+              { "lbl": "Sharing (2-3u) — 7 Hari", "price": "12k" },
+              { "lbl": "Sharing (2-3u) — 14 Hari", "price": "18k" },
+              { "lbl": "Sharing (2-3u) — 1 Bulan", "price": "24k" },
+              { "lbl": "Private — 7 Hari", "price": "18k" },
+              { "lbl": "Private — 14 Hari", "price": "24k" },
+              { "lbl": "Private — 1 Bulan", "price": "30k" }
+            ],
+            "notes": "ⓘ <b>catatan:</b><ul><li> Akun dari seller/customer (MBO)</li><li>Orderan sharing history akan tercampur dan dapat dilihat oleh user lain </li><li>Akses Research Papers, Clinical Trial, Web Search, find and chat with papers</li><li> Systematic reviews && extract data</li></ul>"
+          },
+          {
             "name": "◟♯ . / ms365 . !",
             "badge": "╰┈➤ all garansi backfree only",
             "rows": [
@@ -742,6 +784,19 @@
             "rows": [
               { "lbl": "Close Sementara", "price": "Error" }
             ]
+          },
+{
+            "name": "◟♯ . / elicit ai pro . !",
+            "badge": "╰┈➤ all garansi backfree only",
+            "rows": [
+              { "lbl": "Sharing (2-3u) — 7 Hari", "price": "12k" },
+              { "lbl": "Sharing (2-3u) — 14 Hari", "price": "18k" },
+              { "lbl": "Sharing (2-3u) — 1 Bulan", "price": "24k" },
+              { "lbl": "Private — 7 Hari", "price": "18k" },
+              { "lbl": "Private — 14 Hari", "price": "24k" },
+              { "lbl": "Private — 1 Bulan", "price": "30k" }
+            ],
+            "notes": "ⓘ <b>catatan:</b><ul><li> Akun dari seller/customer (MBO)</li><li>Orderan sharing history akan tercampur dan dapat dilihat oleh user lain </li><li>Akses Research Papers, Clinical Trial, Web Search, find and chat with papers</li><li> Systematic reviews && extract data</li></ul>"
           },
           {
             "name": "◟♯ . / ms365 . !",
