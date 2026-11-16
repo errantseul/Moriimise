@@ -171,20 +171,13 @@
             "name": "◟♯ . / loklok . !",
             "badge": "╰┈➤ all garansi backfree only",
             "rows": [
-              { "lbl": "Sharing Basic 4u — 1 Hari", "price": "7k" },
-              { "lbl": "Sharing Basic 4u — 3 Hari", "price": "10k" },
-              { "lbl": "Sharing Basic 4u — 7 Hari", "price": "14k" },
-              { "lbl": "Sharing Basic 4u — 14 Hari", "price": "20k" },
-              { "lbl": "Sharing Basic 4u — 1 Bulan", "price": "28k" },
-              { "lbl": "Private Basic — 7 Hari", "price": "20k" },
-              { "lbl": "Private Basic — 14 Hari", "price": "40k" },
-              { "lbl": "Private Basic — 1 Bulan", "price": "60k" },
-              { "lbl": "Sharing Standard 3u — 14 Hari", "price": "26k" },
-              { "lbl": "Sharing Standard 3u — 1 Bulan", "price": "32k" },
-              { "lbl": "Private Standard — 7 Hari", "price": "38k" },
-              { "lbl": "Private Standard — 1 Bulan", "price": "80k" }
+              { "lbl": "Sharing 4U Basic — 1 Bulan", "price": "25k" },
+              { "lbl": "Sharing 3U Basic — 1 Bulan", "price": "30k" },
+              { "lbl": "Sharing 5U Std — 1 Bulan", "price": "40k" },
+              { "lbl": "Private Basic — 1 Bulan", "price": "62k" },
+              { "lbl": "Private Std — 1 Bulan", "price": "85k" }
             ],
-            "notes": "ⓘ <b>catatan:</b><ul><li>Loklok (nama lama) = LOKTV/ROOKTV (nama baru)</li><li>Risiko beli sharing akun akan sering terlogout dan memerlukan OTP untuk login</li><li>Basic tidak bisa nonton di tv, standard bisa nonton di tv + short movie</li><li>Sharing 4u, limit stream 2u</li></ul>"
+            "notes": "ⓘ <b>catatan:</b><ul><li>Private made by order</li><li> Basic no login tv (hanya bisa mobile dan laptop), Standar bisa login tv</li><li>Limit stream 2u</li><li> Max login 1 device, tidak boleh pindah pindah device </li></ul>"
           },
           {
             "name": "◟♯ . / crunchyroll . !",
@@ -527,6 +520,16 @@
             ],
             "notes": "ⓘ <b>catatan:</b><ul><li>Head bisa invite 5 member</li></ul>"
           },
+{
+            "name": "◟♯ . / coursera plus . !",
+            "badge": "╰┈➤ all garansi backfree only",
+            "rows": [
+              { "lbl": "Private — 7 Hari", "price": "20k" },
+              { "lbl": "Private — 14 Hari", "price": "34k" },
+              { "lbl": "Private — 1 Bulan", "price": "55k" }
+            ],
+            "notes": "ⓘ <b>catatan:</b><ul><li> Order diatas durasi 7 hari, sistem renew/replace akun per-week</li><li>Bisa verif nama sendiri menggunakan nama kalian</li><li> No garansi ketika ingin claim sertifikat, dll karna kadang tetap ter-lock. (hanya course-nya yang unlock / premium)</li></ul>"
+          },
           {
             "name": "◟♯ . / claude . !",
             "badge": "╰┈➤ all garansi backfree / disable only",
@@ -580,6 +583,27 @@
               { "lbl": "Private — 12 Bulan", "price": "140k" }
             ],
             "notes": "ⓘ <b>catatan:</b><ul><li>Via invite email buyer</li><li>1 family get 5TB storage drive</li><li>Limit join family dalam setahun hanya 2×</li></ul>"
+          },
+{
+            "name": "◟♯ . / google flow pro . !",
+            "badge": "╰┈➤ all garansi backfree only",
+            "rows": [
+              { "lbl": "Private — 1 Bulan", "price": "30k" },
+              { "lbl": "Private — 2 Bulan", "price": "48k" },
+              { "lbl": "Private — 3 Bulan", "price": "65k" }
+            ],
+            "notes": "ⓘ <b>catatan:</b><ul><li> Bisa menggunakan email cust </li><li> Mendapatkan credit flow sebanyak 1.000 tambahan setiap bulan (tidak include dengan poin AI)</li><li> Bisa membuat berbagai karakter yang sesuai dengan prompt untuk video yang konsisten atau memulai dari awal</li><li> Support nano banana pro, nano banana 2, nano banana lite. Support berbagai spotlight creatives & template</li><li> Edit video dengan Omni </li></ul>"
+          },
+
+{
+            "name": "◟♯ . / notebooklm pro . !",
+            "badge": "╰┈➤ all garansi backfree only",
+            "rows": [
+              { "lbl": "Private — 1 Bulan", "price": "30k" },
+              { "lbl": "Private — 2 Bulan", "price": "40k" },
+              { "lbl": "Private — 3 Bulan", "price": "55k" }
+            ],
+            "notes": "ⓘ <b>catatan:</b><ul><li> Bisa menggunakan email cust </li></ul>"
           },
           {
             "name": "◟♯ . / perplexity . !",
@@ -717,6 +741,16 @@
             ],
             "notes": "ⓘ <b>catatan:</b><ul><li>Head bisa invite 5 member</li></ul>"
           },
+{
+            "name": "◟♯ . / coursera plus . !",
+            "badge": "╰┈➤ all garansi backfree only",
+            "rows": [
+              { "lbl": "Private — 7 Hari", "price": "20k" },
+              { "lbl": "Private — 14 Hari", "price": "34k" },
+              { "lbl": "Private — 1 Bulan", "price": "55k" }
+            ],
+            "notes": "ⓘ <b>catatan:</b><ul><li> Order diatas durasi 7 hari, sistem renew/replace akun per-week</li><li>Bisa verif nama sendiri menggunakan nama kalian</li><li> No garansi ketika ingin claim sertifikat, dll karna kadang tetap ter-lock. (hanya course-nya yang unlock / premium)</li></ul>"
+          },
           {
             "name": "◟♯ . / claude . !",
             "badge": "╰┈➤ all garansi backfree / disable only",
@@ -770,6 +804,26 @@
               { "lbl": "Private — 12 Bulan", "price": "140k" }
             ],
             "notes": "ⓘ <b>catatan:</b><ul><li>Via invite email buyer</li><li>1 family get 5TB storage drive</li><li>Limit join family dalam setahun hanya 2×</li></ul>"
+          },
+          {
+            "name": "◟♯ . / google flow pro . !",
+            "badge": "╰┈➤ all garansi backfree only",
+            "rows": [
+              { "lbl": "Private — 1 Bulan", "price": "30k" },
+              { "lbl": "Private — 2 Bulan", "price": "48k" },
+              { "lbl": "Private — 3 Bulan", "price": "65k" }
+            ],
+            "notes": "ⓘ <b>catatan:</b><ul><li> Bisa menggunakan email cust </li><li> Mendapatkan credit flow sebanyak 1.000 tambahan setiap bulan (tidak include dengan poin AI)</li><li> Bisa membuat berbagai karakter yang sesuai dengan prompt untuk video yang konsisten atau memulai dari awal</li><li> Support nano banana pro, nano banana 2, nano banana lite. Support berbagai spotlight creatives & template</li><li> Edit video dengan Omni </li></ul>"
+          },
+          {
+            "name": "◟♯ . / notebooklm pro . !",
+            "badge": "╰┈➤ all garansi backfree only",
+            "rows": [
+              { "lbl": "Private — 1 Bulan", "price": "30k" },
+              { "lbl": "Private — 2 Bulan", "price": "40k" },
+              { "lbl": "Private — 3 Bulan", "price": "55k" }
+            ],
+            "notes": "ⓘ <b>catatan:</b><ul><li> Bisa menggunakan email cust </li></ul>"
           },
           {
             "name": "◟♯ . / perplexity . !",
